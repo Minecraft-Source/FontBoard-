@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "arabic",
+      "name": "Arabic Fonts",
+      "language": "Arabic",
+      "size": "9.66 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Arabic-Fonts.zip"
+    },
+    {
+      "id": "armenian",
+      "name": "Armenian Fonts",
+      "language": "Armenian",
+      "size": "20.94 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Armenian-Fonts.zip"
+    },
+    {
+      "id": "chinese-simplified",
+      "name": "Chinese Simplified Fonts",
+      "language": "Simplified Chinese",
+      "size": "53.92 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Chinese-Simplified-Fonts.zip"
+    },
+    {
+      "id": "devanagari",
+      "name": "Devanagari Fonts",
+      "language": "Devanagari",
+      "size": "2.56 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Devanagari-Fonts.zip"
+    },
+    {
+      "id": "chinese-traditional",
+      "name": "Chinese Traditional Fonts",
+      "language": "Traditional Chinese",
+      "size": "48.41 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Chinese-Traditional-Fonts.zip"
+    },
+    {
+      "id": "english",
+      "name": "English Fonts",
+      "language": "English",
+      "size": "18.00 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-English-Fonts.zip"
+    },
+    {
+      "id": "ethiopic",
+      "name": "Ethiopic Fonts",
+      "language": "Ethiopic",
+      "size": "0.95 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Ethiopic-Fonts.zip"
+    },
+    {
+      "id": "hebrew",
+      "name": "Hebrew Fonts",
+      "language": "Hebrew",
+      "size": "14.13 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Hebrew-Fonts.zip"
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese Fonts",
+      "language": "Japanese",
+      "size": "36.94 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Japanese-Fonts.zip"
+    },
+    {
+      "id": "khmer",
+      "name": "Khmer Fonts",
+      "language": "Khmer",
+      "size": "0.56 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Khmer-Fonts.zip"
+    },
+    {
+      "id": "korean",
+      "name": "Korean Fonts",
+      "language": "Korean",
+      "size": "16.72 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Korean-Fonts.zip"
+    },
+    {
+      "id": "lao",
+      "name": "Lao Fonts",
+      "language": "Lao",
+      "size": "0.56 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Lao-Fonts.zip"
+    },
+    {
+      "id": "myanmar",
+      "name": "Myanmar Fonts",
+      "language": "Myanmar",
+      "size": "0.33 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Myanmar-Fonts.zip"
+    },
+    {
+      "id": "thai",
+      "name": "Thai Fonts",
+      "language": "Thai",
+      "size": "2.03 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Thai-Fonts.zip"
+    },
+    {
+      "id": "tibetan",
+      "name": "Tibetan Fonts",
+      "language": "Tibetan",
+      "size": "0.32 MB",
+      "url": "https://raw.githubusercontent.com/Minecraft-Source/WingdingskeyboardV2/main/Language-Fonts/FontBoard-Tibetan-Fonts.zip"
+    }
+  ]
+}
